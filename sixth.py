@@ -26,7 +26,6 @@ def download_url_and_get_all_hrefs(url):
 if __name__ == "__main__":
     try:
         url = sys.argv[1]
-
         odkazy = download_url_and_get_all_hrefs(url)
         print(odkazy)
 

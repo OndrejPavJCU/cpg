@@ -30,7 +30,7 @@ def je_tah_mozny(figurka, cilova_pozice, obsazene_pozice):
     if typ == "král":
         # Král se může pohnout maximálně o 1 pole v jakémkoliv směru.
         # Nápověda: rozdíl řádků a sloupců (absolutní hodnota abs()) musí být <= 1.
-        if ds <= 1 and (dr > 0 or ds > 0):
+        if dr <= 1 and ds <= 1 and (dr > 0 or ds > 0):
             return True
         
     elif typ == "jezdec":
